@@ -31,7 +31,7 @@ The client has a default connection. The default can be defined with the `setDef
 As the default, the user agent will be `LaudisNeo4j/<version>`. If this behaviour is undesirable, the `setUserAgent` can be used to change the value.
 
 ```php
-use Laudis\Neo4j\ClientBuilder;$client = ClientBuilder::create()
+$client = \Laudis\Neo4j\ClientBuilder::create()
     ->addBoltConnection('main', 'bolt://neo4j:password@core')
     ->setUserAgent('MyApp/2.0 (X11; Linux x86_64)')
     ->build();
