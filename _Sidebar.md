@@ -1,6 +1,8 @@
+# Table of contents
+
 [Home]()
 
-# Basics
+## Basics
 
 [Installation]()
 
@@ -11,7 +13,7 @@
 [Standard result format]()
 
 
-# Diving deeper
+## Diving deeper
 
 [Causal clusters and routing]()
 
@@ -22,8 +24,10 @@
 [Result Formatting]()
 
 
-# extending
+## Extending the client
 
 [Custom result formatting]()
+
+[Testing interface implementations]()
 
 [Contributing]()
