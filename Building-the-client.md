@@ -18,7 +18,7 @@ It should be fairly obvious what is happening here. All available methods on the
 
 When building a client, you add connection configurations to connection pools. These configurations can be either HTTP (`addHttpConnection`) or bolt (`addBoltConnection`). The first argument is their alias or name, and the second argument is their URL.
 
-Keep in mind this URL needs to be valid! If the URL is invalid, an `\InvalidArgumentException` will be thrown immediately! If the URL is not reachable, the error will only happen once you try to connect to it. These exceptions are driver-specific and are not defined within the client. Connections are lazily initialized, so the error might happen later in your application once you try and run a query over the misconfigured connection.
+> Keep in mind this URL needs to be valid! If the URL is invalid, an `\InvalidArgumentException` will be thrown immediately! If the URL is not reachable, the error will only happen once you try to connect to it. These exceptions are driver-specific and are not defined within the client. Connections are lazily initialized, so the error might happen later in your application once you try and run a query over the misconfigured connection.
 
 As a final argument, you can provide custom configuration injections to fine-tune the behaviour. Information about this can be found in the [configuration]() section.
 
