@@ -23,7 +23,7 @@
 
 [Available result formatters](https://github.com/laudis-technologies/neo4j-php-client/wiki/Available-result-formatters)
 
-[Available result formatters](https://github.com/laudis-technologies/neo4j-php-client/wiki/Available-result-formatters)
+[Error handling](https://github.com/laudis-technologies/neo4j-php-client/wiki/Error-handling)
 
 ## Extending the client
 
