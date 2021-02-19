@@ -12,7 +12,7 @@ $client->run(
 );
 ```
 
-The parameters can be any iterable object. The connection alias can be used to run the query over a connection which is not the default.
+The parameters can be any iterable object. The connection alias can be used to run the query over a connection that is not the default.
 
 You can also use statement objects to run queries:
 
@@ -34,7 +34,7 @@ $results = $client->runStatements([
 ]);
 ```
 
-The statements just need to be wrapped in any iterable.
+The statements need to be wrapped in any iterable.
 
 ### Differentiating between parameter type
 
@@ -66,7 +66,7 @@ $tsx = $client->openTransaction(
 );
 ```
 
-> Note that `openTransaction` only returns the transaction object, not the results of the provided statements.
+> Note that `openTransaction` only returns the transaction object, not the provided statements' results.
 
 The transaction can run statements just like the client object as long as it is still open.
 
@@ -88,7 +88,7 @@ $tsx->commit([Statement::create('MATCH (x) RETURN x LIMIT 100')]);
 
 ### Transaction/Client Tip
 
-Because the transaction and client have the same api to run queries, except for the connection alias, they can be interchangeable. The example uses PHP8 features and [psalm](https://psalm.dev/).
+Because the transaction and client have the same API to run queries, they can be interchangeable except for the connection alias. The example uses PHP8 features and [psalm](https://psalm.dev/).
 
 ```php
 use Laudis\Neo4j\Contracts\ClientInterface;
@@ -99,7 +99,6 @@ use Laudis\Neo4j\Contracts\TransactionInterface;
  */
 final class AgnosticRepository {
     /**
-     * AgnosticRepository constructor.
      * @param ClientInterface<T>|TransactionInterface<T> $tsx
      */
     public function __construct(private ClientInterface|TransactionInterface $tsx)
@@ -124,7 +123,7 @@ final class AgnosticRepository {
 }
 ```
 
-This way you can use Dependency Injection to determine wether the actions running over the the repository will be in the form of a transaction or a 
+This way, you can use Dependency Injection to determine whether the actions running over the repository will be in the form of a transaction or a 
 
 ### Quick IDE integration tip
 
