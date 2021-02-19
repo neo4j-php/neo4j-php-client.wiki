@@ -15,9 +15,9 @@
 
 ## Diving deeper
 
-[Causal clusters and routing](https://github.com/laudis-technologies/neo4j-php-client/wiki/Causal-clusters-and-Routing)
-
 [Configuring connections](https://github.com/laudis-technologies/neo4j-php-client/wiki/Configuring-connections)
+
+[Causal clusters and routing](https://github.com/laudis-technologies/neo4j-php-client/wiki/Causal-clusters-and-Routing)
 
 [Psalm template overview](https://github.com/laudis-technologies/neo4j-php-client/wiki/Psalm-template-overview)
 
