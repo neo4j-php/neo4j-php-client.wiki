@@ -1,1 +1,1 @@
-> **This client is a work in progress and is being prepared for version 2.0. If you need valid documentation, please refer to the README.MD**
+**This client is a work in progress and is being prepared for version 2.0. If you need valid documentation, please refer to the README.MD**
