@@ -4,7 +4,7 @@ In the neo4j php client, flexibility is a major concern. The way results are pro
 
 Even though the client is highly configurable, the standard format is probably good enough for 90% of the use cases.
 
-## php-ds
+## PHP-DS
 
 The result uses the php-ds library. These data structures are competent, flexible and fast. It furthermore provides a consistent interface and works seamlessly with other iterables. To get the full power of them, however, you will need to [install the extension](https://www.php.net/manual/en/ds.installation.php). If you do not care for this, a polyfill is provided.
 
