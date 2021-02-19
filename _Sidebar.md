@@ -1,33 +1,33 @@
 # Table of contents
 
-[Home]()
+[Home](https://github.com/laudis-technologies/neo4j-php-client/wiki)
 
 ## Basics
 
-[Installation]()
+[Installation](https://github.com/laudis-technologies/neo4j-php-client/wiki/Installation)
 
-[Building the client]()
+[Building the client](https://github.com/laudis-technologies/neo4j-php-client/wiki/Building-the-client)
 
-[Running queries]()
+[Running queries](https://github.com/laudis-technologies/neo4j-php-client/wiki/Running-Queries)
 
-[Standard result format]()
+[Standard result format](https://github.com/laudis-technologies/neo4j-php-client/wiki/Standard-result-format)
 
 
 ## Diving deeper
 
-[Causal clusters and routing]()
+[Causal clusters and routing](https://github.com/laudis-technologies/neo4j-php-client/wiki/Causal-clusters-and-Routing)
 
-[Configurating connections]()
+[Configuring connections](https://github.com/laudis-technologies/neo4j-php-client/wiki/Configuring-connections)
 
-[Psalm template overview]()
+[Psalm template overview](https://github.com/laudis-technologies/neo4j-php-client/wiki/Psalm-template-overview)
 
-[Result Formatting]()
+[Result Formatting](https://github.com/laudis-technologies/neo4j-php-client/wiki/Result-formatting)
 
 
 ## Extending the client
 
-[Custom result formatting]()
+[Custom result formatting](https://github.com/laudis-technologies/neo4j-php-client/wiki/Custom-result-formatting)
 
-[Testing interface implementations]()
+[Testing interface implementations](https://github.com/laudis-technologies/neo4j-php-client/wiki/Testing-interface-implementations)
 
-[Contributing]()
+[Contributing](https://github.com/laudis-technologies/neo4j-php-client/wiki/Contributing)
