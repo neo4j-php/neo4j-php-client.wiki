@@ -21,7 +21,7 @@
 
 [Psalm template overview](https://github.com/laudis-technologies/neo4j-php-client/wiki/Psalm-template-overview)
 
-[Available result formatters](https://github.com/laudis-technologies/neo4j-php-client/wiki/Result-formatting)
+[Available result formatters](https://github.com/laudis-technologies/neo4j-php-client/wiki/Available-result-formatters)
 
 
 ## Extending the client
