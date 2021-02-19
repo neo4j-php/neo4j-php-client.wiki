@@ -14,7 +14,7 @@ $client = \Laudis\Neo4j\ClientBuilder::create()
 
 It should be fairly obvious what is happening here. All available methods on the client builder are explained below:
 
-### adding connections
+### Adding connections
 
 When building a client, you add connection configurations to connection pools. These configurations can be either HTTP (`addHttpConnection`) or bolt (`addBoltConnection`). The first argument is their alias or name, and the second argument is their URL.
 
@@ -22,19 +22,19 @@ When building a client, you add connection configurations to connection pools. T
 
 As a final argument, you can provide custom configuration injections to fine-tune the behaviour. Information about this can be found in the [configuration]() section.
 
-### default connection
+### Default connection
 
 The client has a default connection. The default can be defined with the `setDefaultConnection` method. If you don't explicitly define a default connection, the first added connection will be the default. The default connection will become relevant in the [sending cypher queries]() section.
 
-### setting the user agent
+### Setting the user agent
 
 As the default, the user agent will be `LaudisNeo4j/<version>`. If this behaviour is undesirable, the `setUserAgent` can be used to change the value.
 
-### changing the result format
+### Changing the result format
 
 The result format can be manipulated with custom formatters, configured with the `setFormatter` method. This is relevant in the [configuring result format]() section.
 
-### building the client
+### Building the client
 
 Once you try and build the client, two additional checks will occur. One where the client will check if there are any connections at all and one where the default connection is actually one that exists in the pool. If these checks pass, you will unleash the full power of the client!
 
