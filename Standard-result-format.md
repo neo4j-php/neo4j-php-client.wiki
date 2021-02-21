@@ -6,7 +6,7 @@ Even though the client is highly configurable, the standard format is probably g
 
 ## Php-ds
 
-The result uses the php-ds library. These data structures are competent, flexible and fast. It furthermore provides a consistent interface and works seamlessly with other iterables. However, to get the full power of them, you will need to [install the extension](https://www.php.net/manual/en/ds.installation.php). If you do not care for this, a polyfill is provided.
+The result uses the [php-ds](https://www.php.net/manual/en/book.ds.php) library. These data structures are competent, flexible and fast. It furthermore provides a consistent interface and works seamlessly with other iterables. However, to get the full power of them, you will need to [install the extension](https://www.php.net/manual/en/ds.installation.php). If you do not care for this, a polyfill is provided.
 
 The way the results work is strictly typed by psalm, but if you want to have an overview of the structure, here it is:
 
