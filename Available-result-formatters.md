@@ -42,7 +42,10 @@ The statistics of each query can be exposed to the results. This formatter retur
 To provide maximum flexibility, all formatters can be combined. This means you can request a super result returning all formats at once. In reality, this will probably be used to return a format in combination with the statistics:
 
 ```php
-$client = $client->withFormatter(new CombinedFormatter(['results' => new BasicFormatter(), 'stats' => new StatisticsFormatter()]);
+$client = $client->withFormatter(new CombinedFormatter([
+    'results' => new BasicFormatter(), 
+    'stats' => new StatisticsFormatter()
+]);
 ```
 
 The results will now have their formats combined:
