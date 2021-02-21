@@ -4,7 +4,7 @@ As been hinted to in previous articles, the result format is a central part of t
 
 ### Choosing a formatter
 
-In a way, the three provided formatters are extensions of one another. The basic formatted only return actual results in the form of classic PHP arrays. It's simple, convenient and intuitive. The OGM formatter stands for Object Graph Map formatter and takes this one step further and directly maps to types found in Cypher translated to PHP classes. Finally, the graph formatter will do a lot of work to build the OGM result to an actually linked graph, traversable and searchable.
+In a way, the three provided formatters are extensions of one another. The basic formatted only return actual results in the form of classic PHP arrays. It's simple, convenient and intuitive. The OGM formatter stands for Object Graph Map formatter and takes this one step further and directly maps to types found in Cypher translated to PHP classes. Finally, the graph formatter will do much work to build the OGM result to an actually linked graph, traversable and searchable.
 
 When it comes to memory and CPU usage, the basic formatter is the cheapest, then the OGM and finally the graph formatter. On the other hand, a graph format can be converted to an OGM format, and an OGM format can be converted to a basic format, but never the other way around. In short, the default is the easiest and fastest, but you can easily swap the formats to your domain needs.
 
@@ -37,7 +37,7 @@ foreach ($node->relationships() as $relationship) {
 
 The statistics of each query can be exposed to the results. This formatter returns a `StatementStatistics` object for every query, which can be used to query everything to the nodes affected to the system updates the query affected.
 
-### Combined Formatter
+### Combined formatter
 
 To provide maximum flexibility, all formatters can be combined. This means you can request a super result returning all formats at once. In reality, this will probably be used to return a format in combination with the statistics:
 
@@ -52,4 +52,35 @@ $result = $client->run('CREATE (x:X) RETURN x');
 
 echo $result['results']->count(); // will echo 1
 echo $result['stats']->getNodesCreated(); // will echo 1
+```
+
+### ErrorToFalse formatter
+
+The error formatter uses the decorator pattern to decide how to handle errors. As a standard, errors will be thrown from the drivers and the client and immediately travel up to the stack. 
+
+The error formatted transforms the exceptions to false:
+
+```php
+$handler = new ErrorToFalseFormatter();
+$client = $client->withFormatter($handler);
+
+$result = $client->run('gobbeldigook');
+
+echo $result //echos false
+$handler->getErrors(); // Returns the error;
+```
+
+### Promise Formatter
+
+The result can also be returned in the form of an A+ promise.
+
+```php
+$client = $client->withFormatter(new PromiseFormatter());
+
+$result = $client->run('gobbeldigook')
+    ->then(static fn ($result) => true, static fn ($error) => false)
+    ->wait()
+;
+
+echo $result; // echos false
 ```
