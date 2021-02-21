@@ -37,7 +37,7 @@ foreach ($node->relationships() as $relationship) {
 
 The statistics of each query can be exposed to the results. This formatter returns a `StatementStatistics` object for every query, which can be used to query everything to the nodes affected to the system updates the query affected.
 
-### Multiple Formatter
+### Combined Formatter
 
 To provide maximum flexibility, all formatters can be combined. This means you can request a super result returning all formats at once. In reality, this will probably be used to return a format in combination with the statistics:
 
