@@ -48,6 +48,13 @@ $httpConfig = HttpConfig::create()->withClient(static function () {
     return new MyCustomStreamFactory();
 });
 ```
+The HTTP API also exposes a JOLT API. This is a direct graph representation in JSON and is specified [here](https://neo4j.com/docs/http-api/current/actions/result-format/#_jolt). The client can work with this format when using the config like this:
+
+```php
+$config = HttpConfig::create()->withJolt(JoltMode::STRICT());
+```
+
+The JoltMode has three types: strict, sparse and off. Off is self-explanatory and the difference between strict and space can be found on the [neo4j page](https://neo4j.com/docs/http-api/current/actions/result-format/#_jolt).
 
 ## Bolt configuration
 
