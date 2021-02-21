@@ -22,9 +22,9 @@ The Graph formatted essentially wires the OGM together to build an actually dire
 
 ```php
 $client = $clientBuilder->withGraph($client);
-$result = $client->run('MATCH (x:Article) - [:ContainsReferenceTo] -> (y:Article)');
+$graph = $client->run('MATCH (x:Article) - [:ContainsReferenceTo] -> (y:Article)');
 
-$node = $result->getGraph()->enter(HasLabel::create('Article')->and(HasAttribute::create('slug', 'neo4j-is-awesome')))->first();
+$node = $graph->enter(HasLabel::create('Article')->and(HasAttribute::create('slug', 'neo4j-is-awesome')))->first();
 
 foreach ($node->relationships() as $relationship) {
     if (!$relationship->endNode()->relationships()->isEmpty()) {
