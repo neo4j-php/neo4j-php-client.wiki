@@ -41,6 +41,13 @@ $client = \Laudis\Neo4j\ClientBuilder::create()
 
 The result format can be manipulated with custom formatters, configured with the `setFormatter` method. This is relevant in the [configuring result format]() section.
 
+```php
+$client = \Laudis\Neo4j\ClientBuilder::create()
+    ->addBoltConnection('main', 'bolt://neo4j:password@core')
+    ->setFormatter(new OGMFormatter())
+    ->build();
+```
+
 ### Building the client
 
 Once you try and build the client, two additional checks will occur. One where the client will check if there are any connections at all and one where the default connection is actually one that exists in the pool. If these checks pass, you will unleash the full power of the client!
